@@ -1,0 +1,5 @@
+{
+  "name": "Hotelero Pro",
+  "description": "A comprehensive hotel management system with features for reservations, room management, cleaning, restaurant, events, warehouse, accounting, and a Gemini-powered smart assistant.",
+  "requestFramePermissions": []
+}
